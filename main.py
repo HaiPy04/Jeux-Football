@@ -5,6 +5,7 @@ Run this file directly to launch the application:
 """
 
 from game import Game
+#premier commentaire isma
 
 
 def main() -> None:
